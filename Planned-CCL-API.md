@@ -14,6 +14,7 @@ CCL is Iconus's input format and scripting language.
 * `values`
 ## Mutable collection (list, map, etc.) manipulation
 ### Constructors
+* `set`
 * `add`
 * `add-all`
 * `del-key`
@@ -44,6 +45,13 @@ CCL is Iconus's input format and scripting language.
 ## &lt;nil> - Nil
 ## &lt;bool> - Boolean
 * `bool`
+* `and`
+* `or`
+* `not`
+* `if`
+* `while`
+* `case`
+* `cond`
 ## &lt;number> - Double-precision floating point number
 ## &lt;string> - Null-terminated string
 ## &lt;list> - Basic list
@@ -51,6 +59,7 @@ CCL is Iconus's input format and scripting language.
 * `list`
 * `>list`
 * `range`
+* `split`
 ### Selectors
 * head
 * tail
@@ -64,12 +73,27 @@ CCL is Iconus's input format and scripting language.
 * `map`
 * `>map`
 * `partition`, `partition/pair`
+## &lt;future> - Asynchronous computation
+* `future`
+* `>future`
+## &lt;event> - Asynchronous events
+* `event`
+* `connect`
+* `disconnect`
+* `fire`
+* `wait`
 ## &lt;function> - Functions
 * `apply`
 ## &lt;class> - Classes
+### Construction
+* `class`
+### Reflection
 * `get-class`
 * `is?`
 * `to`
+## &lt;error> - Error handling
+* `try`
+* `throw`
 # filesystem - Accessing the server's filesystem
 ## &lt;file> - Paths and files
 * `ls`: Returns a list of files.
