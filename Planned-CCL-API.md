@@ -12,27 +12,28 @@ CCL is Iconus's input format and scripting language.
 * `field-values`
 * `keys`
 * `values`
-### Transformers
-* `each`
-* `each\pair`
-* `filter`
-* `filter\pair`
 ## Mutable collection (list, map, etc.) manipulation
-### Selectors
+### Constructors
 * `add`
 * `add-all`
+* `del-key`
+* `del-val`
+* `del-keys`
+* `del-vals`
 * `concat`
 * `slice`
 ### Mutators
 * `clear!`
 * `add!`
 * `add-all!`
-* `concat!`
-### Mutating transformers
-* `each!`
-* `each!/pair`
-* `filter!`
-* `filter!/pair`
+* `del-key!`
+* `del-val!`
+* `del-keys!`
+* `del-vals!`
+### Transformers
+* `each`, `each!`, `each/pair`, `each!/pair`
+* `filter`, `filter!`, `filter/pair`, `filter!/pair`
+* `count`, `count!`, `count/pair`, `count!/pair`
 ## Variable manipulation
 * `local`
 * `global`
@@ -49,10 +50,20 @@ CCL is Iconus's input format and scripting language.
 ### Constructors
 * `list`
 * `>list`
+* `range`
+### Selectors
+* head
+* tail
+* behead
+* curtail
+### Mutators
+* behead!
+* curtail!
 ## &lt;map> - Basic hash-map
 ### Constructors
 * `map`
 * `>map`
+* `partition`, `partition/pair`
 ## &lt;function> - Functions
 * `apply`
 ## &lt;class> - Classes
