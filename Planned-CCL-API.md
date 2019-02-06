@@ -99,8 +99,25 @@ CCL is Iconus's input format and scripting language.
 * `ls`: Returns a list of files.
 * `cat`: Returns a str/raw by default, or something else if a correct cat handler is defined.
 ## &lt;str/raw> - Output of calls to `cat`
-## &lt;image> - Images
 # os - OS integration
 ## Executing commands
 * `system` - calls out to an OS binary
 ## &lt;sys-out> - Output of system calls
+# image - Image manipulation
+## &lt;image> - Images
+# table - Tables and queries
+* `table`
+* `>table`
+* `get-row`
+* `get-col`
+* `get-cols`
+* `add-row`
+* `add-rows`
+* `add-col`
+* `add-cols`
+* `del-row`
+* `del-rows`
+* `del-col`
+* `del-cols`
+* `select`
+* `join`
